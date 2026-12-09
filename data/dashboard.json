@@ -1,30 +1,30 @@
 {
   "meta": {
     "symbol": "NQ=F",
-    "as_of_et": "16:59:59 ET",
-    "live_last_bar_et": "16:59:59 ET",
+    "as_of_et": "01:32:59 ET",
+    "live_last_bar_et": "01:32:59 ET",
     "evaluation_mode": "live",
     "range_5m": "60d",
-    "n_bars": 13502,
-    "window_start_et": "2026-09-29 00:05:00 ET",
-    "window_end_et": "2026-12-08 16:59:59 ET",
-    "last_price": 26685.25,
-    "snapshot_generated_utc": "2026-12-08T22:10:52.189307+00:00"
+    "n_bars": 13317,
+    "window_start_et": "2026-09-30 00:05:00 ET",
+    "window_end_et": "2026-12-09 01:32:59 ET",
+    "last_price": 26431.5,
+    "snapshot_generated_utc": "2026-12-09T06:43:12.593213+00:00"
   },
   "headline": "Momentum pressure rising as downside volatility expands.",
   "subheadline": "Live NQ feed blended with NVIDIA QPO scenario optimization and KX distillation backtest conventions.",
   "watchlist": [
     {
       "symbol": "NQ",
-      "change_pct": -3.23
+      "change_pct": -2.45
     },
     {
       "symbol": "ES",
-      "change_pct": -2.3
+      "change_pct": -1.68
     },
     {
       "symbol": "RTY",
-      "change_pct": -2.52
+      "change_pct": -2.18
     },
     {
       "symbol": "VX",
@@ -48,36 +48,36 @@
   "health": {
     "model": "Healthy",
     "feed": "Synced",
-    "drift": "-2.59%"
+    "drift": "-2.90%"
   },
   "risk": {
     "account_size": 50000,
-    "allocated_pct": 0.0
+    "allocated_pct": 23.0
   },
   "execution_plan": {
     "eligible": false,
     "action_next_bar": "HOLD",
     "current_position": "HOLD",
     "signal_changed": false,
-    "as_of_et": "16:59:59 ET",
-    "next_bar_et": "17:04:59 ET",
-    "entry_reference": 26685.25,
+    "as_of_et": "01:32:59 ET",
+    "next_bar_et": "01:37:59 ET",
+    "entry_reference": 26431.5,
     "stop_price": null,
     "target_price": null,
-    "stop_distance_points": 12.5,
-    "target_distance_points": 20.0,
+    "stop_distance_points": 17.5,
+    "target_distance_points": 28.0,
     "risk_per_trade_usd": 250.0,
     "contract_plan": {
       "nq": 0,
       "mnq": 0,
-      "risk_per_nq_usd": 250.0,
-      "risk_per_mnq_usd": 25.0,
+      "risk_per_nq_usd": 350.0,
+      "risk_per_mnq_usd": 35.0,
       "sleeve_weight": 0.0
     },
     "prop_rules": {
       "max_trades_per_day": 12,
-      "trades_today": 0,
-      "daily_model_pnl_usd": 0.0,
+      "trades_today": 2,
+      "daily_model_pnl_usd": -11.54,
       "daily_loss_limit_usd": 1000.0,
       "checks": [
         {
@@ -92,33 +92,33 @@
         },
         {
           "name": "Same-Day Session Window",
-          "pass": false,
-          "detail": "Next bar 2026-12-08 17:04:59 ET must be within the NQ session window (18:00 -> 16:55 ET pre-close flatten)."
+          "pass": true,
+          "detail": "Next bar 2026-12-09 01:37:59 ET must be within the NQ session window (18:00 -> 16:55 ET pre-close flatten)."
         },
         {
           "name": "Daily Trade Cap",
           "pass": true,
-          "detail": "0/12 signal changes today."
+          "detail": "2/12 signal changes today."
         },
         {
           "name": "Daily Loss Guard",
           "pass": true,
-          "detail": "Model day PnL $0.00 vs limit -$1,000.00."
+          "detail": "Model day PnL $-11.54 vs limit -$1,000.00."
         }
       ]
     },
     "backtest_window": {
-      "start_et": "2026-09-29 00:05:00 ET",
-      "end_et": "2026-12-08 16:59:59 ET",
+      "start_et": "2026-09-30 00:05:00 ET",
+      "end_et": "2026-12-09 01:32:59 ET",
       "range_5m": "60d",
-      "bars": 13502,
+      "bars": 13317,
       "trading_session_days": 51,
-      "sessions_equiv_78bar": 173.1,
-      "sessions_equiv": 173.1,
-      "trades": 127,
-      "trades_per_session": 2.49,
-      "trades_per_session_equiv_78bar": 0.73,
-      "avg_return_per_trade_pct": -0.0247
+      "sessions_equiv_78bar": 170.73,
+      "sessions_equiv": 170.73,
+      "trades": 126,
+      "trades_per_session": 2.47,
+      "trades_per_session_equiv_78bar": 0.74,
+      "avg_return_per_trade_pct": -0.0238
     },
     "constraint_checks": {
       "max_hold_minutes": 90,
@@ -127,105 +127,105 @@
       "loss_cap_violation_count": 0,
       "cross_session_violation_count": 0,
       "exit_reason_distribution": {
-        "loss_cap": 75,
+        "loss_cap": 74,
         "signal_flat": 52
       }
     },
     "notes": "Signal is generated on 5m bar close; execute on next 5m bar open to mirror model timing. Intrabar stop-touch exits enforce the $500 active-loss cap, max hold is 90 minutes, and overnight holds are blocked (same-session-day trades only)."
   },
   "kpis": {
-    "forecast_confidence_pct": 50.73851418988099,
-    "expected_session_return_pct": -0.5476853031153384,
-    "projected_max_drawdown_pct": -0.5457779291390746,
-    "sharpe_rolling_20": -2.074083209898477,
-    "max_drawdown_pct": -4.261556787335108,
-    "total_return_pct": -3.138124561023392,
-    "win_rate_pct": 38.582677165354326,
-    "n_trades": 127,
-    "trades_per_day": 2.4901960784313726,
-    "avg_hold_minutes": 20.020861172976986,
+    "forecast_confidence_pct": 51.32743171792301,
+    "expected_session_return_pct": -0.10358191469790297,
+    "projected_max_drawdown_pct": -0.9539542564096372,
+    "sharpe_rolling_20": -1.9835344707275964,
+    "max_drawdown_pct": -4.106097400561993,
+    "total_return_pct": -3.0035350420400397,
+    "win_rate_pct": 38.88888888888889,
+    "n_trades": 126,
+    "trades_per_day": 2.4705882352941178,
+    "avg_hold_minutes": 20.043100890207715,
     "max_hold_minutes_observed": 90.0,
     "max_hold_violation_count": 0,
     "loss_cap_violation_count": 0,
     "cross_session_violation_count": 0,
-    "winning_trades_lifetime": 510,
+    "winning_trades_lifetime": 511,
     "losing_trades_lifetime": 837,
-    "total_pnl_lifetime_pct": 15.759820665654416,
-    "total_pnl_lifetime_usd": 7879.910332827196
+    "total_pnl_lifetime_pct": 16.009820665654416,
+    "total_pnl_lifetime_usd": 8004.910332827196
   },
   "forecast": {
     "points": [
-      26607.0,
-      26632.75,
-      26651.0,
-      26666.5,
-      26683.25,
-      26706.25,
-      26707.25,
-      26704.0,
-      26688.5,
-      26705.5,
-      26693.0,
-      26676.5,
-      26663.75,
-      26659.25,
-      26665.0,
-      26692.5,
-      26699.5,
-      26686.5,
-      26673.5,
-      26697.25,
-      26711.25,
-      26715.25,
-      26727.25,
-      26718.75,
-      26701.75,
-      26653.25,
-      26689.25,
-      26693.5,
-      26711.0,
-      26719.75,
-      26702.5,
-      26711.5,
-      26737.75,
-      26740.25,
-      26734.0,
-      26733.0,
-      26730.0,
-      26735.25,
-      26736.75,
-      26734.75,
-      26727.0,
-      26726.5,
-      26715.75,
-      26707.75,
-      26698.25,
-      26692.0,
-      26692.75,
-      26686.5,
-      26690.0,
-      26681.25,
-      26676.5,
-      26677.0,
-      26681.25,
-      26683.5,
-      26684.75,
-      26685.25
+      26641.5,
+      26656.0,
+      26615.0,
+      26617.75,
+      26560.75,
+      26583.0,
+      26562.25,
+      26538.0,
+      26503.5,
+      26480.75,
+      26484.75,
+      26489.5,
+      26436.0,
+      26454.5,
+      26463.5,
+      26482.75,
+      26468.75,
+      26435.75,
+      26422.75,
+      26437.0,
+      26452.25,
+      26431.25,
+      26429.0,
+      26445.75,
+      26462.0,
+      26434.0,
+      26431.75,
+      26420.25,
+      26415.0,
+      26430.25,
+      26415.25,
+      26419.0,
+      26429.0,
+      26440.75,
+      26438.25,
+      26439.0,
+      26433.0,
+      26442.5,
+      26437.0,
+      26405.0,
+      26407.0,
+      26419.75,
+      26437.0,
+      26435.75,
+      26433.75,
+      26427.75,
+      26418.75,
+      26443.0,
+      26448.0,
+      26434.75,
+      26438.75,
+      26413.75,
+      26424.75,
+      26440.25,
+      26431.5,
+      26431.5
     ],
     "horizon_label": "5m horizon \u2022 live feed \u2022 cost-adjusted"
   },
   "regimes": [
     {
-      "kind": "bull",
-      "label": "Impulse"
-    },
-    {
-      "kind": "bull",
-      "label": "Trend Hold"
-    },
-    {
       "kind": "neutral",
-      "label": "Pause"
+      "label": "Absorb"
+    },
+    {
+      "kind": "bear",
+      "label": "Fade"
+    },
+    {
+      "kind": "bear",
+      "label": "Liquidation"
     },
     {
       "kind": "neutral",
@@ -260,15 +260,15 @@
       },
       {
         "sleeve": "Short Signal",
-        "weight": 0.0,
-        "expected_return_pct": 0.042322467795062886,
-        "cvar_loss_pct": 0.0005495828950408808,
-        "daily_var_pct": -0.0,
+        "weight": 0.23,
+        "expected_return_pct": 0.0430061691249139,
+        "cvar_loss_pct": 0.0005784017115832448,
+        "daily_var_pct": -0.00013303239366414633,
         "status": "Hedge"
       },
       {
         "sleeve": "Cash Buffer",
-        "weight": 1.0,
+        "weight": 0.77,
         "expected_return_pct": 0.0,
         "cvar_loss_pct": 0.0,
         "daily_var_pct": -0.0,
@@ -278,239 +278,239 @@
   },
   "events": [
     {
-      "time": "16:59",
-      "message": "NQ close synced at 26,685.25 from Yahoo 5m feed."
+      "time": "01:32",
+      "message": "NQ close synced at 26,431.50 from Yahoo 5m feed."
     },
     {
-      "time": "17:10:50",
-      "message": "Backtest updated: Sharpe -2.07, win rate 38.6%."
+      "time": "01:43:10",
+      "message": "Backtest updated: Sharpe -1.98, win rate 38.9%."
     },
     {
-      "time": "17:10:50",
-      "message": "CVaR sizing refreshed: long 0.00, short 0.00, cash 1.00."
+      "time": "01:43:10",
+      "message": "CVaR sizing refreshed: long 0.00, short 0.23, cash 0.77."
     },
     {
-      "time": "17:10:50",
-      "message": "KX distillation overlay: 500 FinGPT records, Sharpe 0.06, CVaR-sized Sharpe 0.22."
+      "time": "01:43:10",
+      "message": "KX distillation overlay: 500 FinGPT records, Sharpe -0.20, CVaR-sized Sharpe -0.14."
     },
     {
-      "time": "17:10:50",
+      "time": "01:43:10",
       "message": "QPO overlay: 600 Gaussian scenarios, gaussian fit, top sleeve ES."
     },
     {
-      "time": "17:10:50",
-      "message": "PDF trend overlay: 63d momentum -9.38%, bias SHORT."
+      "time": "01:43:10",
+      "message": "PDF trend overlay: 63d momentum -9.27%, bias SHORT."
     }
   ],
   "signals": [
     {
-      "time": "14:35",
-      "close": 26689.25,
+      "time": "23:05",
+      "close": 26431.75,
       "signal": "HOLD",
-      "bar_return_pct": 0.1350679560653954,
+      "bar_return_pct": -0.008511765150941968,
       "strategy_return_pct": 0.0
     },
     {
-      "time": "14:40",
-      "close": 26693.5,
+      "time": "23:10",
+      "close": 26420.25,
       "signal": "HOLD",
-      "bar_return_pct": 0.01592401435034705,
+      "bar_return_pct": -0.04350828076082741,
       "strategy_return_pct": 0.0
     },
     {
-      "time": "14:45",
-      "close": 26711.0,
+      "time": "23:15",
+      "close": 26415.0,
       "signal": "HOLD",
-      "bar_return_pct": 0.06555903122483002,
+      "bar_return_pct": -0.019871121582876773,
       "strategy_return_pct": 0.0
     },
     {
-      "time": "14:50",
-      "close": 26719.75,
+      "time": "23:20",
+      "close": 26430.25,
       "signal": "HOLD",
-      "bar_return_pct": 0.03275803975890083,
+      "bar_return_pct": 0.05773234904410373,
       "strategy_return_pct": 0.0
     },
     {
-      "time": "14:55",
-      "close": 26702.5,
+      "time": "23:25",
+      "close": 26415.25,
       "signal": "HOLD",
-      "bar_return_pct": -0.06455898726597367,
+      "bar_return_pct": -0.056753152164659815,
       "strategy_return_pct": 0.0
     },
     {
-      "time": "15:00",
-      "close": 26711.5,
+      "time": "23:30",
+      "close": 26419.0,
       "signal": "HOLD",
-      "bar_return_pct": 0.03370470929688232,
+      "bar_return_pct": 0.014196344914396041,
       "strategy_return_pct": 0.0
     },
     {
-      "time": "15:05",
-      "close": 26737.75,
+      "time": "23:35",
+      "close": 26429.0,
       "signal": "HOLD",
-      "bar_return_pct": 0.09827227972970443,
+      "bar_return_pct": 0.037851546235663724,
       "strategy_return_pct": 0.0
     },
     {
-      "time": "15:10",
-      "close": 26740.25,
+      "time": "23:40",
+      "close": 26440.75,
       "signal": "HOLD",
-      "bar_return_pct": 0.009350076203121055,
+      "bar_return_pct": 0.04445873850694313,
       "strategy_return_pct": 0.0
     },
     {
-      "time": "15:15",
-      "close": 26734.0,
+      "time": "23:45",
+      "close": 26438.25,
       "signal": "HOLD",
-      "bar_return_pct": -0.023373005114013516,
+      "bar_return_pct": -0.009455102446035002,
       "strategy_return_pct": 0.0
     },
     {
-      "time": "15:20",
-      "close": 26733.0,
+      "time": "23:50",
+      "close": 26439.0,
       "signal": "HOLD",
-      "bar_return_pct": -0.003740555098376599,
+      "bar_return_pct": 0.0028367989560579843,
       "strategy_return_pct": 0.0
     },
     {
-      "time": "15:25",
-      "close": 26730.0,
+      "time": "23:55",
+      "close": 26433.0,
       "signal": "HOLD",
-      "bar_return_pct": -0.011222085063404781,
+      "bar_return_pct": -0.022693747872461135,
       "strategy_return_pct": 0.0
     },
     {
-      "time": "15:30",
-      "close": 26735.25,
+      "time": "00:05",
+      "close": 26442.5,
       "signal": "HOLD",
-      "bar_return_pct": 0.01964085297418631,
+      "bar_return_pct": 0.03593992358037302,
       "strategy_return_pct": 0.0
     },
     {
-      "time": "15:35",
-      "close": 26736.75,
+      "time": "00:10",
+      "close": 26437.0,
       "signal": "HOLD",
-      "bar_return_pct": 0.005610570314472466,
+      "bar_return_pct": -0.020799848728372886,
       "strategy_return_pct": 0.0
     },
     {
-      "time": "15:40",
-      "close": 26734.75,
+      "time": "00:15",
+      "close": 26405.0,
       "signal": "HOLD",
-      "bar_return_pct": -0.007480340729520229,
+      "bar_return_pct": -0.12104247834474412,
       "strategy_return_pct": 0.0
     },
     {
-      "time": "15:45",
-      "close": 26727.0,
+      "time": "00:20",
+      "close": 26407.0,
       "signal": "HOLD",
-      "bar_return_pct": -0.028988488764622823,
+      "bar_return_pct": 0.0075743230448778644,
       "strategy_return_pct": 0.0
     },
     {
-      "time": "15:50",
-      "close": 26726.5,
+      "time": "00:25",
+      "close": 26419.75,
       "signal": "HOLD",
-      "bar_return_pct": -0.001870767388782879,
+      "bar_return_pct": 0.0482826523270345,
       "strategy_return_pct": 0.0
     },
     {
-      "time": "15:55",
-      "close": 26715.75,
+      "time": "00:30",
+      "close": 26437.0,
       "signal": "HOLD",
-      "bar_return_pct": -0.04022225132359269,
+      "bar_return_pct": 0.06529206370234389,
       "strategy_return_pct": 0.0
     },
     {
-      "time": "16:00",
-      "close": 26707.75,
+      "time": "00:35",
+      "close": 26435.75,
       "signal": "HOLD",
-      "bar_return_pct": -0.029944882700279795,
+      "bar_return_pct": -0.004728221810341567,
       "strategy_return_pct": 0.0
     },
     {
-      "time": "16:05",
-      "close": 26698.25,
+      "time": "00:40",
+      "close": 26433.75,
       "signal": "HOLD",
-      "bar_return_pct": -0.03557019966114705,
+      "bar_return_pct": -0.0075655126107638335,
       "strategy_return_pct": 0.0
     },
     {
-      "time": "16:10",
-      "close": 26692.0,
+      "time": "00:45",
+      "close": 26427.75,
       "signal": "HOLD",
-      "bar_return_pct": -0.023409774048860882,
+      "bar_return_pct": -0.022698255071641367,
       "strategy_return_pct": 0.0
     },
     {
-      "time": "16:15",
-      "close": 26692.75,
+      "time": "00:50",
+      "close": 26418.75,
       "signal": "HOLD",
-      "bar_return_pct": 0.0028098306608721714,
+      "bar_return_pct": -0.03405511252376763,
       "strategy_return_pct": 0.0
     },
     {
-      "time": "16:20",
-      "close": 26686.5,
+      "time": "00:55",
+      "close": 26443.0,
       "signal": "HOLD",
-      "bar_return_pct": -0.023414597596725702,
+      "bar_return_pct": 0.09179086822805772,
       "strategy_return_pct": 0.0
     },
     {
-      "time": "16:25",
-      "close": 26690.0,
+      "time": "01:00",
+      "close": 26448.0,
       "signal": "HOLD",
-      "bar_return_pct": 0.0131152455361325,
+      "bar_return_pct": 0.018908595847672353,
       "strategy_return_pct": 0.0
     },
     {
-      "time": "16:30",
-      "close": 26681.25,
+      "time": "01:05",
+      "close": 26434.75,
       "signal": "HOLD",
-      "bar_return_pct": -0.03278381416260772,
+      "bar_return_pct": -0.05009830611010284,
       "strategy_return_pct": 0.0
     },
     {
-      "time": "16:35",
-      "close": 26676.5,
+      "time": "01:10",
+      "close": 26438.75,
       "signal": "HOLD",
-      "bar_return_pct": -0.0178027641133755,
+      "bar_return_pct": 0.015131597612990476,
       "strategy_return_pct": 0.0
     },
     {
-      "time": "16:40",
-      "close": 26677.0,
+      "time": "01:15",
+      "close": 26413.75,
       "signal": "HOLD",
-      "bar_return_pct": 0.0018743088486120744,
+      "bar_return_pct": -0.09455817691834902,
       "strategy_return_pct": 0.0
     },
     {
-      "time": "16:45",
-      "close": 26681.25,
+      "time": "01:20",
+      "close": 26424.75,
       "signal": "HOLD",
-      "bar_return_pct": 0.01593132661093826,
+      "bar_return_pct": 0.041644976574700676,
       "strategy_return_pct": 0.0
     },
     {
-      "time": "16:50",
-      "close": 26683.5,
+      "time": "01:25",
+      "close": 26440.25,
       "signal": "HOLD",
-      "bar_return_pct": 0.008432888264230498,
+      "bar_return_pct": 0.05865713015260315,
       "strategy_return_pct": 0.0
     },
     {
-      "time": "16:55",
-      "close": 26684.75,
+      "time": "01:30",
+      "close": 26431.5,
       "signal": "HOLD",
-      "bar_return_pct": 0.0046845428823055445,
+      "bar_return_pct": -0.033093484365692455,
       "strategy_return_pct": 0.0
     },
     {
-      "time": "16:59",
-      "close": 26685.25,
+      "time": "01:32",
+      "close": 26431.5,
       "signal": "HOLD",
-      "bar_return_pct": 0.0018737293772660413,
+      "bar_return_pct": 0.0,
       "strategy_return_pct": 0.0
     }
   ],
@@ -914,25 +914,25 @@
     "path": "./trade_logs/nq_trade_history.jsonl",
     "csv_path": "./trade_logs/nq_trade_history.csv",
     "summary": {
-      "total_trades": 1347,
-      "winning_trades": 510,
+      "total_trades": 1348,
+      "winning_trades": 511,
       "losing_trades": 837,
-      "win_rate_pct": 37.8619153674833,
-      "avg_pnl_pct": 0.011699941102935721,
-      "total_pnl_pct": 15.759820665654416,
-      "avg_pnl_usd": 5.849970551467852,
-      "total_pnl_usd": 7879.910332827196,
-      "avg_hold_minutes": 20.020861172976986,
+      "win_rate_pct": 37.9080118694362,
+      "avg_pnl_pct": 0.011876721562058172,
+      "total_pnl_pct": 16.009820665654416,
+      "avg_pnl_usd": 5.938360781029077,
+      "total_pnl_usd": 8004.910332827196,
+      "avg_hold_minutes": 20.043100890207715,
       "max_hold_minutes": 90.0,
       "exit_reason_distribution": {
         "unknown": 93,
         "loss_cap": 647,
-        "signal_flat": 603,
+        "signal_flat": 604,
         "time_cap": 3,
         "end_of_data": 1
       },
       "first_entry_et": "2026-01-16 10:15:00 ET",
-      "last_exit_et": "2026-12-03 02:50:00 ET"
+      "last_exit_et": "2026-12-08 19:15:00 ET"
     },
     "all": [
       {
@@ -32493,7 +32493,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.503772+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.136507+00:00",
         "cumulative_pnl_pct": 18.759820665654413,
         "cumulative_pnl_usd": 9379.910332827196
       },
@@ -32522,7 +32522,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.503807+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.136539+00:00",
         "cumulative_pnl_pct": 17.759820665654413,
         "cumulative_pnl_usd": 8879.910332827196
       },
@@ -32551,7 +32551,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.503844+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.136569+00:00",
         "cumulative_pnl_pct": 16.759820665654413,
         "cumulative_pnl_usd": 8379.910332827196
       },
@@ -32580,7 +32580,7 @@
         "pnl_usd": -135.0,
         "trade_profit_usd": -135.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.503891+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.136601+00:00",
         "cumulative_pnl_pct": 16.489820665654413,
         "cumulative_pnl_usd": 8244.910332827196
       },
@@ -32870,7 +32870,7 @@
         "pnl_usd": 105.0,
         "trade_profit_usd": 105.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.504927+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.137272+00:00",
         "cumulative_pnl_pct": 18.46982066565441,
         "cumulative_pnl_usd": 9234.910332827196
       },
@@ -32899,7 +32899,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.505964+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.137891+00:00",
         "cumulative_pnl_pct": 17.46982066565441,
         "cumulative_pnl_usd": 8734.910332827196
       },
@@ -32928,7 +32928,7 @@
         "pnl_usd": 1135.0,
         "trade_profit_usd": 1135.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.506030+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.137933+00:00",
         "cumulative_pnl_pct": 19.73982066565441,
         "cumulative_pnl_usd": 9869.910332827196
       },
@@ -32986,7 +32986,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.506406+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.138193+00:00",
         "cumulative_pnl_pct": 18.71982066565441,
         "cumulative_pnl_usd": 9359.910332827196
       },
@@ -33015,7 +33015,7 @@
         "pnl_usd": 360.0,
         "trade_profit_usd": 360.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.506474+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.138242+00:00",
         "cumulative_pnl_pct": 19.43982066565441,
         "cumulative_pnl_usd": 9719.910332827196
       },
@@ -33131,7 +33131,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.507085+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.138596+00:00",
         "cumulative_pnl_pct": 16.41982066565441,
         "cumulative_pnl_usd": 8209.910332827196
       },
@@ -33160,7 +33160,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.507144+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.138627+00:00",
         "cumulative_pnl_pct": 15.41982066565441,
         "cumulative_pnl_usd": 7709.910332827196
       },
@@ -33305,7 +33305,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.507781+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.139009+00:00",
         "cumulative_pnl_pct": 12.129820665654409,
         "cumulative_pnl_usd": 6064.910332827196
       },
@@ -33334,7 +33334,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.507838+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.139044+00:00",
         "cumulative_pnl_pct": 11.129820665654409,
         "cumulative_pnl_usd": 5564.910332827196
       },
@@ -33363,7 +33363,7 @@
         "pnl_usd": 280.0,
         "trade_profit_usd": 280.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.507874+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.139076+00:00",
         "cumulative_pnl_pct": 11.689820665654409,
         "cumulative_pnl_usd": 5844.910332827196
       },
@@ -33392,7 +33392,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.508400+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.139394+00:00",
         "cumulative_pnl_pct": 10.689820665654409,
         "cumulative_pnl_usd": 5344.910332827196
       },
@@ -33421,7 +33421,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.508429+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.139413+00:00",
         "cumulative_pnl_pct": 9.689820665654409,
         "cumulative_pnl_usd": 4844.910332827196
       },
@@ -33450,7 +33450,7 @@
         "pnl_usd": 95.0,
         "trade_profit_usd": 95.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.508482+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.139447+00:00",
         "cumulative_pnl_pct": 9.879820665654409,
         "cumulative_pnl_usd": 4939.910332827196
       },
@@ -33479,7 +33479,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.508840+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.139642+00:00",
         "cumulative_pnl_pct": 8.879820665654409,
         "cumulative_pnl_usd": 4439.910332827196
       },
@@ -33508,7 +33508,7 @@
         "pnl_usd": 1450.0,
         "trade_profit_usd": 1450.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.508926+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.139693+00:00",
         "cumulative_pnl_pct": 11.779820665654409,
         "cumulative_pnl_usd": 5889.910332827196
       },
@@ -33682,7 +33682,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.509027+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.139753+00:00",
         "cumulative_pnl_pct": 17.779820665654405,
         "cumulative_pnl_usd": 8889.910332827196
       },
@@ -33711,7 +33711,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.509075+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.139788+00:00",
         "cumulative_pnl_pct": 16.779820665654405,
         "cumulative_pnl_usd": 8389.910332827196
       },
@@ -33740,7 +33740,7 @@
         "pnl_usd": 230.0,
         "trade_profit_usd": 230.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.509110+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.139813+00:00",
         "cumulative_pnl_pct": 17.239820665654406,
         "cumulative_pnl_usd": 8619.910332827196
       },
@@ -33769,7 +33769,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.509207+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.139878+00:00",
         "cumulative_pnl_pct": 16.239820665654406,
         "cumulative_pnl_usd": 8119.910332827196
       },
@@ -33827,7 +33827,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.509250+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.139906+00:00",
         "cumulative_pnl_pct": 14.239820665654406,
         "cumulative_pnl_usd": 7119.910332827196
       },
@@ -33972,7 +33972,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.509603+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.140120+00:00",
         "cumulative_pnl_pct": 10.309820665654406,
         "cumulative_pnl_usd": 5154.910332827196
       },
@@ -34030,7 +34030,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.509636+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.140144+00:00",
         "cumulative_pnl_pct": 8.309820665654406,
         "cumulative_pnl_usd": 4154.910332827196
       },
@@ -34059,7 +34059,7 @@
         "pnl_usd": 205.0,
         "trade_profit_usd": 205.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.509680+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.140173+00:00",
         "cumulative_pnl_pct": 8.719820665654407,
         "cumulative_pnl_usd": 4359.910332827196
       },
@@ -34088,7 +34088,7 @@
         "pnl_usd": 2665.0,
         "trade_profit_usd": 2665.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.509980+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.140360+00:00",
         "cumulative_pnl_pct": 14.049820665654407,
         "cumulative_pnl_usd": 7024.910332827196
       },
@@ -34117,7 +34117,7 @@
         "pnl_usd": 100.0,
         "trade_profit_usd": 100.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.510553+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.140704+00:00",
         "cumulative_pnl_pct": 14.249820665654406,
         "cumulative_pnl_usd": 7124.910332827196
       },
@@ -34349,7 +34349,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.510748+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.140808+00:00",
         "cumulative_pnl_pct": 9.149820665654406,
         "cumulative_pnl_usd": 4574.910332827196
       },
@@ -34523,7 +34523,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.510870+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.140884+00:00",
         "cumulative_pnl_pct": 4.029820665654406,
         "cumulative_pnl_usd": 2014.9103328271958
       },
@@ -34552,7 +34552,7 @@
         "pnl_usd": 350.0,
         "trade_profit_usd": 350.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.510904+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.140905+00:00",
         "cumulative_pnl_pct": 4.729820665654406,
         "cumulative_pnl_usd": 2364.910332827196
       },
@@ -34581,7 +34581,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.511003+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.140967+00:00",
         "cumulative_pnl_pct": 3.7298206656544064,
         "cumulative_pnl_usd": 1864.9103328271958
       },
@@ -34610,7 +34610,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.511037+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.140988+00:00",
         "cumulative_pnl_pct": 2.7298206656544064,
         "cumulative_pnl_usd": 1364.9103328271958
       },
@@ -34668,7 +34668,7 @@
         "pnl_usd": 465.0,
         "trade_profit_usd": 465.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.511070+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.141008+00:00",
         "cumulative_pnl_pct": 2.659820665654406,
         "cumulative_pnl_usd": 1329.9103328271958
       },
@@ -34697,7 +34697,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.511151+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.141059+00:00",
         "cumulative_pnl_pct": 1.6598206656544061,
         "cumulative_pnl_usd": 829.9103328271958
       },
@@ -34726,7 +34726,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.511180+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.141091+00:00",
         "cumulative_pnl_pct": 0.6598206656544061,
         "cumulative_pnl_usd": 329.9103328271958
       },
@@ -34755,7 +34755,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.511230+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.141128+00:00",
         "cumulative_pnl_pct": -0.3401793343455939,
         "cumulative_pnl_usd": -170.08966717280418
       },
@@ -34813,7 +34813,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.511654+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.141377+00:00",
         "cumulative_pnl_pct": -2.340179334345594,
         "cumulative_pnl_usd": -1170.0896671728042
       },
@@ -34842,7 +34842,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.511692+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.141399+00:00",
         "cumulative_pnl_pct": -3.340179334345594,
         "cumulative_pnl_usd": -1670.0896671728042
       },
@@ -34871,7 +34871,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.511727+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.141421+00:00",
         "cumulative_pnl_pct": -4.340179334345594,
         "cumulative_pnl_usd": -2170.089667172804
       },
@@ -34900,7 +34900,7 @@
         "pnl_usd": 35.0,
         "trade_profit_usd": 35.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.511758+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.141442+00:00",
         "cumulative_pnl_pct": -4.270179334345594,
         "cumulative_pnl_usd": -2135.089667172804
       },
@@ -34929,7 +34929,7 @@
         "pnl_usd": 400.0,
         "trade_profit_usd": 400.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.512115+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.141664+00:00",
         "cumulative_pnl_pct": -3.470179334345594,
         "cumulative_pnl_usd": -1735.0896671728042
       },
@@ -35016,7 +35016,7 @@
         "pnl_usd": 660.0,
         "trade_profit_usd": 660.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.512191+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.141712+00:00",
         "cumulative_pnl_pct": -1.120179334345594,
         "cumulative_pnl_usd": -560.0896671728042
       },
@@ -35074,7 +35074,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.512257+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.141754+00:00",
         "cumulative_pnl_pct": -2.420179334345594,
         "cumulative_pnl_usd": -1210.0896671728042
       },
@@ -35103,7 +35103,7 @@
         "pnl_usd": 330.0,
         "trade_profit_usd": 330.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.512299+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.141778+00:00",
         "cumulative_pnl_pct": -1.7601793343455938,
         "cumulative_pnl_usd": -880.0896671728042
       },
@@ -35132,7 +35132,7 @@
         "pnl_usd": 1675.0,
         "trade_profit_usd": 1675.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.512503+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.141905+00:00",
         "cumulative_pnl_pct": 1.5898206656544063,
         "cumulative_pnl_usd": 794.9103328271958
       },
@@ -35219,7 +35219,7 @@
         "pnl_usd": 155.0,
         "trade_profit_usd": 155.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.512933+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.142166+00:00",
         "cumulative_pnl_pct": -0.10017933434559373,
         "cumulative_pnl_usd": -50.089667172804184
       },
@@ -35364,7 +35364,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.513195+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.142332+00:00",
         "cumulative_pnl_pct": -2.660179334345594,
         "cumulative_pnl_usd": -1330.0896671728042
       },
@@ -35422,7 +35422,7 @@
         "pnl_usd": 1575.0,
         "trade_profit_usd": 1575.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.513253+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.142369+00:00",
         "cumulative_pnl_pct": -0.5101793343455943,
         "cumulative_pnl_usd": -255.08966717280418
       },
@@ -35451,7 +35451,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.513400+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.142460+00:00",
         "cumulative_pnl_pct": -1.5101793343455943,
         "cumulative_pnl_usd": -755.0896671728042
       },
@@ -35480,7 +35480,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.513438+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.142485+00:00",
         "cumulative_pnl_pct": -2.5101793343455943,
         "cumulative_pnl_usd": -1255.0896671728042
       },
@@ -35509,7 +35509,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.513465+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.142503+00:00",
         "cumulative_pnl_pct": -3.5101793343455943,
         "cumulative_pnl_usd": -1755.0896671728042
       },
@@ -35538,7 +35538,7 @@
         "pnl_usd": -115.0,
         "trade_profit_usd": -115.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.513497+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.142524+00:00",
         "cumulative_pnl_pct": -3.7401793343455942,
         "cumulative_pnl_usd": -1870.0896671728042
       },
@@ -35567,7 +35567,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.513875+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.142748+00:00",
         "cumulative_pnl_pct": -4.740179334345594,
         "cumulative_pnl_usd": -2370.089667172804
       },
@@ -35625,7 +35625,7 @@
         "pnl_usd": -35.0,
         "trade_profit_usd": -35.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.513922+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.142778+00:00",
         "cumulative_pnl_pct": -5.8101793343455945,
         "cumulative_pnl_usd": -2905.089667172804
       },
@@ -35654,7 +35654,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.514571+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.143179+00:00",
         "cumulative_pnl_pct": -6.8101793343455945,
         "cumulative_pnl_usd": -3405.089667172804
       },
@@ -35683,7 +35683,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.514622+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.143209+00:00",
         "cumulative_pnl_pct": -7.8101793343455945,
         "cumulative_pnl_usd": -3905.089667172804
       },
@@ -35712,7 +35712,7 @@
         "pnl_usd": 185.0,
         "trade_profit_usd": 185.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.514660+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.143233+00:00",
         "cumulative_pnl_pct": -7.440179334345594,
         "cumulative_pnl_usd": -3720.089667172804
       },
@@ -35741,7 +35741,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.514889+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.143380+00:00",
         "cumulative_pnl_pct": -8.440179334345594,
         "cumulative_pnl_usd": -4220.089667172804
       },
@@ -35770,7 +35770,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.515000+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.143449+00:00",
         "cumulative_pnl_pct": -9.440179334345594,
         "cumulative_pnl_usd": -4720.089667172804
       },
@@ -36060,7 +36060,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.515129+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.143530+00:00",
         "cumulative_pnl_pct": -17.960179334345593,
         "cumulative_pnl_usd": -8980.089667172804
       },
@@ -36321,7 +36321,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.515357+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.143672+00:00",
         "cumulative_pnl_pct": -24.210179334345593,
         "cumulative_pnl_usd": -12105.089667172804
       },
@@ -36350,7 +36350,7 @@
         "pnl_usd": 400.0,
         "trade_profit_usd": 400.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.515404+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.143702+00:00",
         "cumulative_pnl_pct": -23.410179334345592,
         "cumulative_pnl_usd": -11705.089667172804
       },
@@ -36379,7 +36379,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.515612+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.143812+00:00",
         "cumulative_pnl_pct": -24.410179334345592,
         "cumulative_pnl_usd": -12205.089667172804
       },
@@ -36408,7 +36408,7 @@
         "pnl_usd": 185.0,
         "trade_profit_usd": 185.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.515655+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.143839+00:00",
         "cumulative_pnl_pct": -24.04017933434559,
         "cumulative_pnl_usd": -12020.089667172804
       },
@@ -36437,7 +36437,7 @@
         "pnl_usd": 435.0,
         "trade_profit_usd": 435.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.515866+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.143972+00:00",
         "cumulative_pnl_pct": -23.17017933434559,
         "cumulative_pnl_usd": -11585.089667172804
       },
@@ -36611,7 +36611,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.515921+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.144007+00:00",
         "cumulative_pnl_pct": -22.630179334345588,
         "cumulative_pnl_usd": -11315.089667172804
       },
@@ -36640,7 +36640,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.515964+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.144035+00:00",
         "cumulative_pnl_pct": -23.630179334345588,
         "cumulative_pnl_usd": -11815.089667172804
       },
@@ -36669,7 +36669,7 @@
         "pnl_usd": 1700.0,
         "trade_profit_usd": 1700.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.516002+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.144058+00:00",
         "cumulative_pnl_pct": -20.230179334345586,
         "cumulative_pnl_usd": -10115.089667172804
       },
@@ -36698,7 +36698,7 @@
         "pnl_usd": 2470.0,
         "trade_profit_usd": 2470.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.516525+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.144398+00:00",
         "cumulative_pnl_pct": -15.290179334345586,
         "cumulative_pnl_usd": -7645.089667172804
       },
@@ -36785,7 +36785,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.516618+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.144438+00:00",
         "cumulative_pnl_pct": -16.00017933434559,
         "cumulative_pnl_usd": -8000.089667172804
       },
@@ -36814,7 +36814,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.516648+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.144457+00:00",
         "cumulative_pnl_pct": -17.00017933434559,
         "cumulative_pnl_usd": -8500.089667172804
       },
@@ -36843,7 +36843,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.516837+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.144572+00:00",
         "cumulative_pnl_pct": -18.00017933434559,
         "cumulative_pnl_usd": -9000.089667172804
       },
@@ -36872,7 +36872,7 @@
         "pnl_usd": 460.0,
         "trade_profit_usd": 460.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.516889+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.144607+00:00",
         "cumulative_pnl_pct": -17.080179334345587,
         "cumulative_pnl_usd": -8540.089667172804
       },
@@ -36901,7 +36901,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.517611+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.145049+00:00",
         "cumulative_pnl_pct": -18.080179334345587,
         "cumulative_pnl_usd": -9040.089667172804
       },
@@ -36959,7 +36959,7 @@
         "pnl_usd": 800.0,
         "trade_profit_usd": 800.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.517669+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.145097+00:00",
         "cumulative_pnl_pct": -17.480179334345586,
         "cumulative_pnl_usd": -8740.089667172804
       },
@@ -37046,7 +37046,7 @@
         "pnl_usd": 4120.0,
         "trade_profit_usd": 4120.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.517798+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.145177+00:00",
         "cumulative_pnl_pct": -7.720179334345586,
         "cumulative_pnl_usd": -3860.089667172804
       },
@@ -37133,7 +37133,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.517904+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.145242+00:00",
         "cumulative_pnl_pct": -0.7501793343455856,
         "cumulative_pnl_usd": -375.0896671728042
       },
@@ -37191,7 +37191,7 @@
         "pnl_usd": 785.0,
         "trade_profit_usd": 785.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.517957+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.145276+00:00",
         "cumulative_pnl_pct": 2.6098206656544143,
         "cumulative_pnl_usd": 1304.9103328271958
       },
@@ -37220,7 +37220,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.518123+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.145374+00:00",
         "cumulative_pnl_pct": 1.6098206656544143,
         "cumulative_pnl_usd": 804.9103328271958
       },
@@ -37249,7 +37249,7 @@
         "pnl_usd": 300.0,
         "trade_profit_usd": 300.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.518178+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.145407+00:00",
         "cumulative_pnl_pct": 2.2098206656544144,
         "cumulative_pnl_usd": 1104.9103328271958
       },
@@ -37278,7 +37278,7 @@
         "pnl_usd": 8035.0,
         "trade_profit_usd": 8035.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.518253+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.145452+00:00",
         "cumulative_pnl_pct": 18.279820665654416,
         "cumulative_pnl_usd": 9139.910332827196
       },
@@ -37307,7 +37307,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.518942+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.145875+00:00",
         "cumulative_pnl_pct": 17.279820665654416,
         "cumulative_pnl_usd": 8639.910332827196
       },
@@ -37336,7 +37336,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.518971+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.145893+00:00",
         "cumulative_pnl_pct": 16.279820665654416,
         "cumulative_pnl_usd": 8139.910332827196
       },
@@ -37365,7 +37365,7 @@
         "pnl_usd": 1045.0,
         "trade_profit_usd": 1045.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.519023+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.145926+00:00",
         "cumulative_pnl_pct": 18.369820665654416,
         "cumulative_pnl_usd": 9184.910332827196
       },
@@ -37452,7 +37452,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.519063+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.145950+00:00",
         "cumulative_pnl_pct": 16.619820665654416,
         "cumulative_pnl_usd": 8309.910332827196
       },
@@ -37481,7 +37481,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.519092+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.145969+00:00",
         "cumulative_pnl_pct": 15.619820665654416,
         "cumulative_pnl_usd": 7809.910332827196
       },
@@ -37510,7 +37510,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.519120+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.145987+00:00",
         "cumulative_pnl_pct": 14.619820665654416,
         "cumulative_pnl_usd": 7309.910332827196
       },
@@ -37539,7 +37539,7 @@
         "pnl_usd": 1005.0,
         "trade_profit_usd": 1005.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.519168+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.146016+00:00",
         "cumulative_pnl_pct": 16.629820665654414,
         "cumulative_pnl_usd": 8314.910332827196
       },
@@ -37568,7 +37568,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.520182+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.146641+00:00",
         "cumulative_pnl_pct": 15.629820665654414,
         "cumulative_pnl_usd": 7814.910332827196
       },
@@ -37597,7 +37597,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.520213+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.146659+00:00",
         "cumulative_pnl_pct": 14.629820665654414,
         "cumulative_pnl_usd": 7314.910332827196
       },
@@ -37626,7 +37626,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.520242+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.146677+00:00",
         "cumulative_pnl_pct": 13.629820665654414,
         "cumulative_pnl_usd": 6814.910332827196
       },
@@ -37655,7 +37655,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.520270+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.146695+00:00",
         "cumulative_pnl_pct": 12.629820665654414,
         "cumulative_pnl_usd": 6314.910332827196
       },
@@ -37684,7 +37684,7 @@
         "pnl_usd": 220.0,
         "trade_profit_usd": 220.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.520312+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.146722+00:00",
         "cumulative_pnl_pct": 13.069820665654413,
         "cumulative_pnl_usd": 6534.910332827196
       },
@@ -37713,7 +37713,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.520435+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.146800+00:00",
         "cumulative_pnl_pct": 12.069820665654413,
         "cumulative_pnl_usd": 6034.910332827196
       },
@@ -37742,7 +37742,7 @@
         "pnl_usd": 1035.0,
         "trade_profit_usd": 1035.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.520499+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.146843+00:00",
         "cumulative_pnl_pct": 14.139820665654414,
         "cumulative_pnl_usd": 7069.910332827196
       },
@@ -37771,7 +37771,7 @@
         "pnl_usd": 1045.0,
         "trade_profit_usd": 1045.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.520712+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.146953+00:00",
         "cumulative_pnl_pct": 16.229820665654415,
         "cumulative_pnl_usd": 8114.910332827196
       },
@@ -37887,7 +37887,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.521014+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.147152+00:00",
         "cumulative_pnl_pct": 18.199820665654414,
         "cumulative_pnl_usd": 9099.910332827196
       },
@@ -37945,7 +37945,7 @@
         "pnl_usd": 20.0,
         "trade_profit_usd": 20.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.521066+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.147186+00:00",
         "cumulative_pnl_pct": 17.239820665654413,
         "cumulative_pnl_usd": 8619.910332827196
       },
@@ -38148,7 +38148,7 @@
         "pnl_usd": 655.0,
         "trade_profit_usd": 655.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.521275+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.147314+00:00",
         "cumulative_pnl_pct": 13.209820665654414,
         "cumulative_pnl_usd": 6604.910332827196
       },
@@ -38438,7 +38438,7 @@
         "pnl_usd": 1210.0,
         "trade_profit_usd": 1210.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.522198+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.147909+00:00",
         "cumulative_pnl_pct": 13.499820665654415,
         "cumulative_pnl_usd": 6749.910332827196
       },
@@ -38554,7 +38554,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.522772+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.148308+00:00",
         "cumulative_pnl_pct": 14.759820665654416,
         "cumulative_pnl_usd": 7379.910332827196
       },
@@ -38583,7 +38583,7 @@
         "pnl_usd": 2150.0,
         "trade_profit_usd": 2150.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.522829+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.148346+00:00",
         "cumulative_pnl_pct": 19.059820665654417,
         "cumulative_pnl_usd": 9529.910332827196
       },
@@ -38612,7 +38612,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.522866+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.148371+00:00",
         "cumulative_pnl_pct": 18.059820665654417,
         "cumulative_pnl_usd": 9029.910332827196
       },
@@ -38641,7 +38641,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.522895+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.148389+00:00",
         "cumulative_pnl_pct": 17.059820665654417,
         "cumulative_pnl_usd": 8529.910332827196
       },
@@ -38670,7 +38670,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.522929+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.148410+00:00",
         "cumulative_pnl_pct": 16.059820665654417,
         "cumulative_pnl_usd": 8029.910332827196
       },
@@ -38699,7 +38699,7 @@
         "pnl_usd": 145.0,
         "trade_profit_usd": 145.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.522973+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.148438+00:00",
         "cumulative_pnl_pct": 16.349820665654416,
         "cumulative_pnl_usd": 8174.910332827196
       },
@@ -38728,7 +38728,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.523412+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.148748+00:00",
         "cumulative_pnl_pct": 15.349820665654416,
         "cumulative_pnl_usd": 7674.910332827196
       },
@@ -38757,7 +38757,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.523450+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.148772+00:00",
         "cumulative_pnl_pct": 14.349820665654416,
         "cumulative_pnl_usd": 7174.910332827196
       },
@@ -38815,7 +38815,7 @@
         "pnl_usd": 915.0,
         "trade_profit_usd": 915.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.523491+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.148801+00:00",
         "cumulative_pnl_pct": 15.179820665654416,
         "cumulative_pnl_usd": 7589.910332827196
       },
@@ -38873,7 +38873,7 @@
         "pnl_usd": 85.0,
         "trade_profit_usd": 85.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.525715+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.150183+00:00",
         "cumulative_pnl_pct": 14.349820665654416,
         "cumulative_pnl_usd": 7174.910332827196
       },
@@ -38902,7 +38902,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.525813+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.150244+00:00",
         "cumulative_pnl_pct": 13.349820665654416,
         "cumulative_pnl_usd": 6674.910332827196
       },
@@ -38931,7 +38931,7 @@
         "pnl_usd": 555.0,
         "trade_profit_usd": 555.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.525869+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.150280+00:00",
         "cumulative_pnl_pct": 14.459820665654416,
         "cumulative_pnl_usd": 7229.910332827196
       },
@@ -38960,7 +38960,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.526189+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.150481+00:00",
         "cumulative_pnl_pct": 13.459820665654416,
         "cumulative_pnl_usd": 6729.910332827196
       },
@@ -38989,7 +38989,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.526221+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.150502+00:00",
         "cumulative_pnl_pct": 12.459820665654416,
         "cumulative_pnl_usd": 6229.910332827196
       },
@@ -39018,7 +39018,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.526248+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.150520+00:00",
         "cumulative_pnl_pct": 11.459820665654416,
         "cumulative_pnl_usd": 5729.910332827196
       },
@@ -39047,7 +39047,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.526280+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.150540+00:00",
         "cumulative_pnl_pct": 10.459820665654416,
         "cumulative_pnl_usd": 5229.910332827196
       },
@@ -39076,7 +39076,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.526415+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.150624+00:00",
         "cumulative_pnl_pct": 9.459820665654416,
         "cumulative_pnl_usd": 4729.910332827196
       },
@@ -39105,7 +39105,7 @@
         "pnl_usd": 1915.0,
         "trade_profit_usd": 1915.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.526489+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.150671+00:00",
         "cumulative_pnl_pct": 13.289820665654416,
         "cumulative_pnl_usd": 6644.910332827196
       },
@@ -39134,7 +39134,7 @@
         "pnl_usd": 1625.0,
         "trade_profit_usd": 1625.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.526781+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.150856+00:00",
         "cumulative_pnl_pct": 16.539820665654418,
         "cumulative_pnl_usd": 8269.910332827196
       },
@@ -39163,7 +39163,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.527142+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.151166+00:00",
         "cumulative_pnl_pct": 15.539820665654418,
         "cumulative_pnl_usd": 7769.910332827196
       },
@@ -39192,7 +39192,7 @@
         "pnl_usd": 130.0,
         "trade_profit_usd": 130.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.527184+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.151195+00:00",
         "cumulative_pnl_pct": 15.799820665654417,
         "cumulative_pnl_usd": 7899.910332827196
       },
@@ -39221,7 +39221,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.527370+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.151330+00:00",
         "cumulative_pnl_pct": 14.799820665654417,
         "cumulative_pnl_usd": 7399.910332827196
       },
@@ -39250,9 +39250,38 @@
         "pnl_usd": 480.0,
         "trade_profit_usd": 480.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.527415+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.151360+00:00",
         "cumulative_pnl_pct": 15.759820665654416,
         "cumulative_pnl_usd": 7879.910332827196
+      },
+      {
+        "trade_id": "1796772300|SHORT",
+        "entry_unix": 1796772300,
+        "entry_et": "2026-12-08 18:25:00 ET",
+        "entry_time_et": "2026-12-08 18:25:00 ET",
+        "entry_price": 26614.5,
+        "exit_unix": 1796775300,
+        "exit_et": "2026-12-08 19:15:00 ET",
+        "exit_time_et": "2026-12-08 19:15:00 ET",
+        "exit_price": 26608.25,
+        "direction": "SHORT",
+        "entry_session_id": "2026-12-09",
+        "exit_session_id": "2026-12-09",
+        "bars_held": 10,
+        "minutes_held": 50.0,
+        "stop_price_at_entry": 26639.5,
+        "max_adverse_excursion_usd": -235.0,
+        "point_value_usd": 20.0,
+        "loss_cap_usd": 500.0,
+        "exit_reason": "signal_flat",
+        "pnl_pct": 0.25,
+        "trade_profit_pct": 0.25,
+        "pnl_usd": 125.0,
+        "trade_profit_usd": 125.0,
+        "result": "WIN",
+        "updated_at_utc": "2026-12-09T06:43:10.152447+00:00",
+        "cumulative_pnl_pct": 16.009820665654416,
+        "cumulative_pnl_usd": 8004.910332827196
       }
     ],
     "recent": [
@@ -70814,7 +70843,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.503772+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.136507+00:00",
         "cumulative_pnl_pct": 18.759820665654413,
         "cumulative_pnl_usd": 9379.910332827196
       },
@@ -70843,7 +70872,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.503807+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.136539+00:00",
         "cumulative_pnl_pct": 17.759820665654413,
         "cumulative_pnl_usd": 8879.910332827196
       },
@@ -70872,7 +70901,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.503844+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.136569+00:00",
         "cumulative_pnl_pct": 16.759820665654413,
         "cumulative_pnl_usd": 8379.910332827196
       },
@@ -70901,7 +70930,7 @@
         "pnl_usd": -135.0,
         "trade_profit_usd": -135.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.503891+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.136601+00:00",
         "cumulative_pnl_pct": 16.489820665654413,
         "cumulative_pnl_usd": 8244.910332827196
       },
@@ -71191,7 +71220,7 @@
         "pnl_usd": 105.0,
         "trade_profit_usd": 105.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.504927+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.137272+00:00",
         "cumulative_pnl_pct": 18.46982066565441,
         "cumulative_pnl_usd": 9234.910332827196
       },
@@ -71220,7 +71249,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.505964+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.137891+00:00",
         "cumulative_pnl_pct": 17.46982066565441,
         "cumulative_pnl_usd": 8734.910332827196
       },
@@ -71249,7 +71278,7 @@
         "pnl_usd": 1135.0,
         "trade_profit_usd": 1135.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.506030+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.137933+00:00",
         "cumulative_pnl_pct": 19.73982066565441,
         "cumulative_pnl_usd": 9869.910332827196
       },
@@ -71307,7 +71336,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.506406+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.138193+00:00",
         "cumulative_pnl_pct": 18.71982066565441,
         "cumulative_pnl_usd": 9359.910332827196
       },
@@ -71336,7 +71365,7 @@
         "pnl_usd": 360.0,
         "trade_profit_usd": 360.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.506474+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.138242+00:00",
         "cumulative_pnl_pct": 19.43982066565441,
         "cumulative_pnl_usd": 9719.910332827196
       },
@@ -71452,7 +71481,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.507085+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.138596+00:00",
         "cumulative_pnl_pct": 16.41982066565441,
         "cumulative_pnl_usd": 8209.910332827196
       },
@@ -71481,7 +71510,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.507144+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.138627+00:00",
         "cumulative_pnl_pct": 15.41982066565441,
         "cumulative_pnl_usd": 7709.910332827196
       },
@@ -71626,7 +71655,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.507781+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.139009+00:00",
         "cumulative_pnl_pct": 12.129820665654409,
         "cumulative_pnl_usd": 6064.910332827196
       },
@@ -71655,7 +71684,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.507838+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.139044+00:00",
         "cumulative_pnl_pct": 11.129820665654409,
         "cumulative_pnl_usd": 5564.910332827196
       },
@@ -71684,7 +71713,7 @@
         "pnl_usd": 280.0,
         "trade_profit_usd": 280.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.507874+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.139076+00:00",
         "cumulative_pnl_pct": 11.689820665654409,
         "cumulative_pnl_usd": 5844.910332827196
       },
@@ -71713,7 +71742,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.508400+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.139394+00:00",
         "cumulative_pnl_pct": 10.689820665654409,
         "cumulative_pnl_usd": 5344.910332827196
       },
@@ -71742,7 +71771,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.508429+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.139413+00:00",
         "cumulative_pnl_pct": 9.689820665654409,
         "cumulative_pnl_usd": 4844.910332827196
       },
@@ -71771,7 +71800,7 @@
         "pnl_usd": 95.0,
         "trade_profit_usd": 95.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.508482+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.139447+00:00",
         "cumulative_pnl_pct": 9.879820665654409,
         "cumulative_pnl_usd": 4939.910332827196
       },
@@ -71800,7 +71829,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.508840+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.139642+00:00",
         "cumulative_pnl_pct": 8.879820665654409,
         "cumulative_pnl_usd": 4439.910332827196
       },
@@ -71829,7 +71858,7 @@
         "pnl_usd": 1450.0,
         "trade_profit_usd": 1450.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.508926+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.139693+00:00",
         "cumulative_pnl_pct": 11.779820665654409,
         "cumulative_pnl_usd": 5889.910332827196
       },
@@ -72003,7 +72032,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.509027+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.139753+00:00",
         "cumulative_pnl_pct": 17.779820665654405,
         "cumulative_pnl_usd": 8889.910332827196
       },
@@ -72032,7 +72061,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.509075+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.139788+00:00",
         "cumulative_pnl_pct": 16.779820665654405,
         "cumulative_pnl_usd": 8389.910332827196
       },
@@ -72061,7 +72090,7 @@
         "pnl_usd": 230.0,
         "trade_profit_usd": 230.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.509110+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.139813+00:00",
         "cumulative_pnl_pct": 17.239820665654406,
         "cumulative_pnl_usd": 8619.910332827196
       },
@@ -72090,7 +72119,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.509207+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.139878+00:00",
         "cumulative_pnl_pct": 16.239820665654406,
         "cumulative_pnl_usd": 8119.910332827196
       },
@@ -72148,7 +72177,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.509250+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.139906+00:00",
         "cumulative_pnl_pct": 14.239820665654406,
         "cumulative_pnl_usd": 7119.910332827196
       },
@@ -72293,7 +72322,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.509603+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.140120+00:00",
         "cumulative_pnl_pct": 10.309820665654406,
         "cumulative_pnl_usd": 5154.910332827196
       },
@@ -72351,7 +72380,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.509636+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.140144+00:00",
         "cumulative_pnl_pct": 8.309820665654406,
         "cumulative_pnl_usd": 4154.910332827196
       },
@@ -72380,7 +72409,7 @@
         "pnl_usd": 205.0,
         "trade_profit_usd": 205.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.509680+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.140173+00:00",
         "cumulative_pnl_pct": 8.719820665654407,
         "cumulative_pnl_usd": 4359.910332827196
       },
@@ -72409,7 +72438,7 @@
         "pnl_usd": 2665.0,
         "trade_profit_usd": 2665.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.509980+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.140360+00:00",
         "cumulative_pnl_pct": 14.049820665654407,
         "cumulative_pnl_usd": 7024.910332827196
       },
@@ -72438,7 +72467,7 @@
         "pnl_usd": 100.0,
         "trade_profit_usd": 100.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.510553+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.140704+00:00",
         "cumulative_pnl_pct": 14.249820665654406,
         "cumulative_pnl_usd": 7124.910332827196
       },
@@ -72670,7 +72699,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.510748+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.140808+00:00",
         "cumulative_pnl_pct": 9.149820665654406,
         "cumulative_pnl_usd": 4574.910332827196
       },
@@ -72844,7 +72873,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.510870+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.140884+00:00",
         "cumulative_pnl_pct": 4.029820665654406,
         "cumulative_pnl_usd": 2014.9103328271958
       },
@@ -72873,7 +72902,7 @@
         "pnl_usd": 350.0,
         "trade_profit_usd": 350.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.510904+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.140905+00:00",
         "cumulative_pnl_pct": 4.729820665654406,
         "cumulative_pnl_usd": 2364.910332827196
       },
@@ -72902,7 +72931,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.511003+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.140967+00:00",
         "cumulative_pnl_pct": 3.7298206656544064,
         "cumulative_pnl_usd": 1864.9103328271958
       },
@@ -72931,7 +72960,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.511037+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.140988+00:00",
         "cumulative_pnl_pct": 2.7298206656544064,
         "cumulative_pnl_usd": 1364.9103328271958
       },
@@ -72989,7 +73018,7 @@
         "pnl_usd": 465.0,
         "trade_profit_usd": 465.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.511070+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.141008+00:00",
         "cumulative_pnl_pct": 2.659820665654406,
         "cumulative_pnl_usd": 1329.9103328271958
       },
@@ -73018,7 +73047,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.511151+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.141059+00:00",
         "cumulative_pnl_pct": 1.6598206656544061,
         "cumulative_pnl_usd": 829.9103328271958
       },
@@ -73047,7 +73076,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.511180+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.141091+00:00",
         "cumulative_pnl_pct": 0.6598206656544061,
         "cumulative_pnl_usd": 329.9103328271958
       },
@@ -73076,7 +73105,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.511230+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.141128+00:00",
         "cumulative_pnl_pct": -0.3401793343455939,
         "cumulative_pnl_usd": -170.08966717280418
       },
@@ -73134,7 +73163,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.511654+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.141377+00:00",
         "cumulative_pnl_pct": -2.340179334345594,
         "cumulative_pnl_usd": -1170.0896671728042
       },
@@ -73163,7 +73192,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.511692+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.141399+00:00",
         "cumulative_pnl_pct": -3.340179334345594,
         "cumulative_pnl_usd": -1670.0896671728042
       },
@@ -73192,7 +73221,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.511727+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.141421+00:00",
         "cumulative_pnl_pct": -4.340179334345594,
         "cumulative_pnl_usd": -2170.089667172804
       },
@@ -73221,7 +73250,7 @@
         "pnl_usd": 35.0,
         "trade_profit_usd": 35.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.511758+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.141442+00:00",
         "cumulative_pnl_pct": -4.270179334345594,
         "cumulative_pnl_usd": -2135.089667172804
       },
@@ -73250,7 +73279,7 @@
         "pnl_usd": 400.0,
         "trade_profit_usd": 400.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.512115+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.141664+00:00",
         "cumulative_pnl_pct": -3.470179334345594,
         "cumulative_pnl_usd": -1735.0896671728042
       },
@@ -73337,7 +73366,7 @@
         "pnl_usd": 660.0,
         "trade_profit_usd": 660.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.512191+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.141712+00:00",
         "cumulative_pnl_pct": -1.120179334345594,
         "cumulative_pnl_usd": -560.0896671728042
       },
@@ -73395,7 +73424,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.512257+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.141754+00:00",
         "cumulative_pnl_pct": -2.420179334345594,
         "cumulative_pnl_usd": -1210.0896671728042
       },
@@ -73424,7 +73453,7 @@
         "pnl_usd": 330.0,
         "trade_profit_usd": 330.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.512299+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.141778+00:00",
         "cumulative_pnl_pct": -1.7601793343455938,
         "cumulative_pnl_usd": -880.0896671728042
       },
@@ -73453,7 +73482,7 @@
         "pnl_usd": 1675.0,
         "trade_profit_usd": 1675.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.512503+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.141905+00:00",
         "cumulative_pnl_pct": 1.5898206656544063,
         "cumulative_pnl_usd": 794.9103328271958
       },
@@ -73540,7 +73569,7 @@
         "pnl_usd": 155.0,
         "trade_profit_usd": 155.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.512933+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.142166+00:00",
         "cumulative_pnl_pct": -0.10017933434559373,
         "cumulative_pnl_usd": -50.089667172804184
       },
@@ -73685,7 +73714,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.513195+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.142332+00:00",
         "cumulative_pnl_pct": -2.660179334345594,
         "cumulative_pnl_usd": -1330.0896671728042
       },
@@ -73743,7 +73772,7 @@
         "pnl_usd": 1575.0,
         "trade_profit_usd": 1575.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.513253+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.142369+00:00",
         "cumulative_pnl_pct": -0.5101793343455943,
         "cumulative_pnl_usd": -255.08966717280418
       },
@@ -73772,7 +73801,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.513400+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.142460+00:00",
         "cumulative_pnl_pct": -1.5101793343455943,
         "cumulative_pnl_usd": -755.0896671728042
       },
@@ -73801,7 +73830,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.513438+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.142485+00:00",
         "cumulative_pnl_pct": -2.5101793343455943,
         "cumulative_pnl_usd": -1255.0896671728042
       },
@@ -73830,7 +73859,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.513465+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.142503+00:00",
         "cumulative_pnl_pct": -3.5101793343455943,
         "cumulative_pnl_usd": -1755.0896671728042
       },
@@ -73859,7 +73888,7 @@
         "pnl_usd": -115.0,
         "trade_profit_usd": -115.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.513497+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.142524+00:00",
         "cumulative_pnl_pct": -3.7401793343455942,
         "cumulative_pnl_usd": -1870.0896671728042
       },
@@ -73888,7 +73917,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.513875+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.142748+00:00",
         "cumulative_pnl_pct": -4.740179334345594,
         "cumulative_pnl_usd": -2370.089667172804
       },
@@ -73946,7 +73975,7 @@
         "pnl_usd": -35.0,
         "trade_profit_usd": -35.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.513922+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.142778+00:00",
         "cumulative_pnl_pct": -5.8101793343455945,
         "cumulative_pnl_usd": -2905.089667172804
       },
@@ -73975,7 +74004,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.514571+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.143179+00:00",
         "cumulative_pnl_pct": -6.8101793343455945,
         "cumulative_pnl_usd": -3405.089667172804
       },
@@ -74004,7 +74033,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.514622+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.143209+00:00",
         "cumulative_pnl_pct": -7.8101793343455945,
         "cumulative_pnl_usd": -3905.089667172804
       },
@@ -74033,7 +74062,7 @@
         "pnl_usd": 185.0,
         "trade_profit_usd": 185.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.514660+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.143233+00:00",
         "cumulative_pnl_pct": -7.440179334345594,
         "cumulative_pnl_usd": -3720.089667172804
       },
@@ -74062,7 +74091,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.514889+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.143380+00:00",
         "cumulative_pnl_pct": -8.440179334345594,
         "cumulative_pnl_usd": -4220.089667172804
       },
@@ -74091,7 +74120,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.515000+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.143449+00:00",
         "cumulative_pnl_pct": -9.440179334345594,
         "cumulative_pnl_usd": -4720.089667172804
       },
@@ -74381,7 +74410,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.515129+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.143530+00:00",
         "cumulative_pnl_pct": -17.960179334345593,
         "cumulative_pnl_usd": -8980.089667172804
       },
@@ -74642,7 +74671,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.515357+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.143672+00:00",
         "cumulative_pnl_pct": -24.210179334345593,
         "cumulative_pnl_usd": -12105.089667172804
       },
@@ -74671,7 +74700,7 @@
         "pnl_usd": 400.0,
         "trade_profit_usd": 400.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.515404+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.143702+00:00",
         "cumulative_pnl_pct": -23.410179334345592,
         "cumulative_pnl_usd": -11705.089667172804
       },
@@ -74700,7 +74729,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.515612+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.143812+00:00",
         "cumulative_pnl_pct": -24.410179334345592,
         "cumulative_pnl_usd": -12205.089667172804
       },
@@ -74729,7 +74758,7 @@
         "pnl_usd": 185.0,
         "trade_profit_usd": 185.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.515655+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.143839+00:00",
         "cumulative_pnl_pct": -24.04017933434559,
         "cumulative_pnl_usd": -12020.089667172804
       },
@@ -74758,7 +74787,7 @@
         "pnl_usd": 435.0,
         "trade_profit_usd": 435.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.515866+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.143972+00:00",
         "cumulative_pnl_pct": -23.17017933434559,
         "cumulative_pnl_usd": -11585.089667172804
       },
@@ -74932,7 +74961,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.515921+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.144007+00:00",
         "cumulative_pnl_pct": -22.630179334345588,
         "cumulative_pnl_usd": -11315.089667172804
       },
@@ -74961,7 +74990,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.515964+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.144035+00:00",
         "cumulative_pnl_pct": -23.630179334345588,
         "cumulative_pnl_usd": -11815.089667172804
       },
@@ -74990,7 +75019,7 @@
         "pnl_usd": 1700.0,
         "trade_profit_usd": 1700.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.516002+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.144058+00:00",
         "cumulative_pnl_pct": -20.230179334345586,
         "cumulative_pnl_usd": -10115.089667172804
       },
@@ -75019,7 +75048,7 @@
         "pnl_usd": 2470.0,
         "trade_profit_usd": 2470.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.516525+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.144398+00:00",
         "cumulative_pnl_pct": -15.290179334345586,
         "cumulative_pnl_usd": -7645.089667172804
       },
@@ -75106,7 +75135,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.516618+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.144438+00:00",
         "cumulative_pnl_pct": -16.00017933434559,
         "cumulative_pnl_usd": -8000.089667172804
       },
@@ -75135,7 +75164,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.516648+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.144457+00:00",
         "cumulative_pnl_pct": -17.00017933434559,
         "cumulative_pnl_usd": -8500.089667172804
       },
@@ -75164,7 +75193,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.516837+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.144572+00:00",
         "cumulative_pnl_pct": -18.00017933434559,
         "cumulative_pnl_usd": -9000.089667172804
       },
@@ -75193,7 +75222,7 @@
         "pnl_usd": 460.0,
         "trade_profit_usd": 460.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.516889+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.144607+00:00",
         "cumulative_pnl_pct": -17.080179334345587,
         "cumulative_pnl_usd": -8540.089667172804
       },
@@ -75222,7 +75251,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.517611+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.145049+00:00",
         "cumulative_pnl_pct": -18.080179334345587,
         "cumulative_pnl_usd": -9040.089667172804
       },
@@ -75280,7 +75309,7 @@
         "pnl_usd": 800.0,
         "trade_profit_usd": 800.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.517669+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.145097+00:00",
         "cumulative_pnl_pct": -17.480179334345586,
         "cumulative_pnl_usd": -8740.089667172804
       },
@@ -75367,7 +75396,7 @@
         "pnl_usd": 4120.0,
         "trade_profit_usd": 4120.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.517798+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.145177+00:00",
         "cumulative_pnl_pct": -7.720179334345586,
         "cumulative_pnl_usd": -3860.089667172804
       },
@@ -75454,7 +75483,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.517904+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.145242+00:00",
         "cumulative_pnl_pct": -0.7501793343455856,
         "cumulative_pnl_usd": -375.0896671728042
       },
@@ -75512,7 +75541,7 @@
         "pnl_usd": 785.0,
         "trade_profit_usd": 785.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.517957+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.145276+00:00",
         "cumulative_pnl_pct": 2.6098206656544143,
         "cumulative_pnl_usd": 1304.9103328271958
       },
@@ -75541,7 +75570,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.518123+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.145374+00:00",
         "cumulative_pnl_pct": 1.6098206656544143,
         "cumulative_pnl_usd": 804.9103328271958
       },
@@ -75570,7 +75599,7 @@
         "pnl_usd": 300.0,
         "trade_profit_usd": 300.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.518178+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.145407+00:00",
         "cumulative_pnl_pct": 2.2098206656544144,
         "cumulative_pnl_usd": 1104.9103328271958
       },
@@ -75599,7 +75628,7 @@
         "pnl_usd": 8035.0,
         "trade_profit_usd": 8035.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.518253+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.145452+00:00",
         "cumulative_pnl_pct": 18.279820665654416,
         "cumulative_pnl_usd": 9139.910332827196
       },
@@ -75628,7 +75657,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.518942+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.145875+00:00",
         "cumulative_pnl_pct": 17.279820665654416,
         "cumulative_pnl_usd": 8639.910332827196
       },
@@ -75657,7 +75686,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.518971+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.145893+00:00",
         "cumulative_pnl_pct": 16.279820665654416,
         "cumulative_pnl_usd": 8139.910332827196
       },
@@ -75686,7 +75715,7 @@
         "pnl_usd": 1045.0,
         "trade_profit_usd": 1045.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.519023+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.145926+00:00",
         "cumulative_pnl_pct": 18.369820665654416,
         "cumulative_pnl_usd": 9184.910332827196
       },
@@ -75773,7 +75802,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.519063+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.145950+00:00",
         "cumulative_pnl_pct": 16.619820665654416,
         "cumulative_pnl_usd": 8309.910332827196
       },
@@ -75802,7 +75831,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.519092+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.145969+00:00",
         "cumulative_pnl_pct": 15.619820665654416,
         "cumulative_pnl_usd": 7809.910332827196
       },
@@ -75831,7 +75860,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.519120+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.145987+00:00",
         "cumulative_pnl_pct": 14.619820665654416,
         "cumulative_pnl_usd": 7309.910332827196
       },
@@ -75860,7 +75889,7 @@
         "pnl_usd": 1005.0,
         "trade_profit_usd": 1005.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.519168+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.146016+00:00",
         "cumulative_pnl_pct": 16.629820665654414,
         "cumulative_pnl_usd": 8314.910332827196
       },
@@ -75889,7 +75918,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.520182+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.146641+00:00",
         "cumulative_pnl_pct": 15.629820665654414,
         "cumulative_pnl_usd": 7814.910332827196
       },
@@ -75918,7 +75947,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.520213+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.146659+00:00",
         "cumulative_pnl_pct": 14.629820665654414,
         "cumulative_pnl_usd": 7314.910332827196
       },
@@ -75947,7 +75976,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.520242+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.146677+00:00",
         "cumulative_pnl_pct": 13.629820665654414,
         "cumulative_pnl_usd": 6814.910332827196
       },
@@ -75976,7 +76005,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.520270+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.146695+00:00",
         "cumulative_pnl_pct": 12.629820665654414,
         "cumulative_pnl_usd": 6314.910332827196
       },
@@ -76005,7 +76034,7 @@
         "pnl_usd": 220.0,
         "trade_profit_usd": 220.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.520312+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.146722+00:00",
         "cumulative_pnl_pct": 13.069820665654413,
         "cumulative_pnl_usd": 6534.910332827196
       },
@@ -76034,7 +76063,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.520435+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.146800+00:00",
         "cumulative_pnl_pct": 12.069820665654413,
         "cumulative_pnl_usd": 6034.910332827196
       },
@@ -76063,7 +76092,7 @@
         "pnl_usd": 1035.0,
         "trade_profit_usd": 1035.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.520499+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.146843+00:00",
         "cumulative_pnl_pct": 14.139820665654414,
         "cumulative_pnl_usd": 7069.910332827196
       },
@@ -76092,7 +76121,7 @@
         "pnl_usd": 1045.0,
         "trade_profit_usd": 1045.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.520712+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.146953+00:00",
         "cumulative_pnl_pct": 16.229820665654415,
         "cumulative_pnl_usd": 8114.910332827196
       },
@@ -76208,7 +76237,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.521014+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.147152+00:00",
         "cumulative_pnl_pct": 18.199820665654414,
         "cumulative_pnl_usd": 9099.910332827196
       },
@@ -76266,7 +76295,7 @@
         "pnl_usd": 20.0,
         "trade_profit_usd": 20.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.521066+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.147186+00:00",
         "cumulative_pnl_pct": 17.239820665654413,
         "cumulative_pnl_usd": 8619.910332827196
       },
@@ -76469,7 +76498,7 @@
         "pnl_usd": 655.0,
         "trade_profit_usd": 655.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.521275+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.147314+00:00",
         "cumulative_pnl_pct": 13.209820665654414,
         "cumulative_pnl_usd": 6604.910332827196
       },
@@ -76759,7 +76788,7 @@
         "pnl_usd": 1210.0,
         "trade_profit_usd": 1210.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.522198+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.147909+00:00",
         "cumulative_pnl_pct": 13.499820665654415,
         "cumulative_pnl_usd": 6749.910332827196
       },
@@ -76875,7 +76904,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.522772+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.148308+00:00",
         "cumulative_pnl_pct": 14.759820665654416,
         "cumulative_pnl_usd": 7379.910332827196
       },
@@ -76904,7 +76933,7 @@
         "pnl_usd": 2150.0,
         "trade_profit_usd": 2150.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.522829+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.148346+00:00",
         "cumulative_pnl_pct": 19.059820665654417,
         "cumulative_pnl_usd": 9529.910332827196
       },
@@ -76933,7 +76962,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.522866+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.148371+00:00",
         "cumulative_pnl_pct": 18.059820665654417,
         "cumulative_pnl_usd": 9029.910332827196
       },
@@ -76962,7 +76991,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.522895+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.148389+00:00",
         "cumulative_pnl_pct": 17.059820665654417,
         "cumulative_pnl_usd": 8529.910332827196
       },
@@ -76991,7 +77020,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.522929+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.148410+00:00",
         "cumulative_pnl_pct": 16.059820665654417,
         "cumulative_pnl_usd": 8029.910332827196
       },
@@ -77020,7 +77049,7 @@
         "pnl_usd": 145.0,
         "trade_profit_usd": 145.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.522973+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.148438+00:00",
         "cumulative_pnl_pct": 16.349820665654416,
         "cumulative_pnl_usd": 8174.910332827196
       },
@@ -77049,7 +77078,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.523412+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.148748+00:00",
         "cumulative_pnl_pct": 15.349820665654416,
         "cumulative_pnl_usd": 7674.910332827196
       },
@@ -77078,7 +77107,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.523450+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.148772+00:00",
         "cumulative_pnl_pct": 14.349820665654416,
         "cumulative_pnl_usd": 7174.910332827196
       },
@@ -77136,7 +77165,7 @@
         "pnl_usd": 915.0,
         "trade_profit_usd": 915.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.523491+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.148801+00:00",
         "cumulative_pnl_pct": 15.179820665654416,
         "cumulative_pnl_usd": 7589.910332827196
       },
@@ -77194,7 +77223,7 @@
         "pnl_usd": 85.0,
         "trade_profit_usd": 85.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.525715+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.150183+00:00",
         "cumulative_pnl_pct": 14.349820665654416,
         "cumulative_pnl_usd": 7174.910332827196
       },
@@ -77223,7 +77252,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.525813+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.150244+00:00",
         "cumulative_pnl_pct": 13.349820665654416,
         "cumulative_pnl_usd": 6674.910332827196
       },
@@ -77252,7 +77281,7 @@
         "pnl_usd": 555.0,
         "trade_profit_usd": 555.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.525869+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.150280+00:00",
         "cumulative_pnl_pct": 14.459820665654416,
         "cumulative_pnl_usd": 7229.910332827196
       },
@@ -77281,7 +77310,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.526189+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.150481+00:00",
         "cumulative_pnl_pct": 13.459820665654416,
         "cumulative_pnl_usd": 6729.910332827196
       },
@@ -77310,7 +77339,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.526221+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.150502+00:00",
         "cumulative_pnl_pct": 12.459820665654416,
         "cumulative_pnl_usd": 6229.910332827196
       },
@@ -77339,7 +77368,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.526248+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.150520+00:00",
         "cumulative_pnl_pct": 11.459820665654416,
         "cumulative_pnl_usd": 5729.910332827196
       },
@@ -77368,7 +77397,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.526280+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.150540+00:00",
         "cumulative_pnl_pct": 10.459820665654416,
         "cumulative_pnl_usd": 5229.910332827196
       },
@@ -77397,7 +77426,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.526415+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.150624+00:00",
         "cumulative_pnl_pct": 9.459820665654416,
         "cumulative_pnl_usd": 4729.910332827196
       },
@@ -77426,7 +77455,7 @@
         "pnl_usd": 1915.0,
         "trade_profit_usd": 1915.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.526489+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.150671+00:00",
         "cumulative_pnl_pct": 13.289820665654416,
         "cumulative_pnl_usd": 6644.910332827196
       },
@@ -77455,7 +77484,7 @@
         "pnl_usd": 1625.0,
         "trade_profit_usd": 1625.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.526781+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.150856+00:00",
         "cumulative_pnl_pct": 16.539820665654418,
         "cumulative_pnl_usd": 8269.910332827196
       },
@@ -77484,7 +77513,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.527142+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.151166+00:00",
         "cumulative_pnl_pct": 15.539820665654418,
         "cumulative_pnl_usd": 7769.910332827196
       },
@@ -77513,7 +77542,7 @@
         "pnl_usd": 130.0,
         "trade_profit_usd": 130.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.527184+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.151195+00:00",
         "cumulative_pnl_pct": 15.799820665654417,
         "cumulative_pnl_usd": 7899.910332827196
       },
@@ -77542,7 +77571,7 @@
         "pnl_usd": -500.0,
         "trade_profit_usd": -500.0,
         "result": "LOSS",
-        "updated_at_utc": "2026-12-08T22:10:49.527370+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.151330+00:00",
         "cumulative_pnl_pct": 14.799820665654417,
         "cumulative_pnl_usd": 7399.910332827196
       },
@@ -77571,9 +77600,38 @@
         "pnl_usd": 480.0,
         "trade_profit_usd": 480.0,
         "result": "WIN",
-        "updated_at_utc": "2026-12-08T22:10:49.527415+00:00",
+        "updated_at_utc": "2026-12-09T06:43:10.151360+00:00",
         "cumulative_pnl_pct": 15.759820665654416,
         "cumulative_pnl_usd": 7879.910332827196
+      },
+      {
+        "trade_id": "1796772300|SHORT",
+        "entry_unix": 1796772300,
+        "entry_et": "2026-12-08 18:25:00 ET",
+        "entry_time_et": "2026-12-08 18:25:00 ET",
+        "entry_price": 26614.5,
+        "exit_unix": 1796775300,
+        "exit_et": "2026-12-08 19:15:00 ET",
+        "exit_time_et": "2026-12-08 19:15:00 ET",
+        "exit_price": 26608.25,
+        "direction": "SHORT",
+        "entry_session_id": "2026-12-09",
+        "exit_session_id": "2026-12-09",
+        "bars_held": 10,
+        "minutes_held": 50.0,
+        "stop_price_at_entry": 26639.5,
+        "max_adverse_excursion_usd": -235.0,
+        "point_value_usd": 20.0,
+        "loss_cap_usd": 500.0,
+        "exit_reason": "signal_flat",
+        "pnl_pct": 0.25,
+        "trade_profit_pct": 0.25,
+        "pnl_usd": 125.0,
+        "trade_profit_usd": 125.0,
+        "result": "WIN",
+        "updated_at_utc": "2026-12-09T06:43:10.152447+00:00",
+        "cumulative_pnl_pct": 16.009820665654416,
+        "cumulative_pnl_usd": 8004.910332827196
       }
     ]
   },
@@ -77584,14 +77642,14 @@
     "loss_cap_violation_count": 0,
     "cross_session_violation_count": 0,
     "exit_reason_distribution": {
-      "loss_cap": 75,
+      "loss_cap": 74,
       "signal_flat": 52
     }
   },
   "signal_mix": {
     "buy": 0,
-    "sell": 0,
-    "hold": 120
+    "sell": 10,
+    "hold": 110
   },
   "signal_mix_lookback_bars": 120,
   "config": {
@@ -77601,10 +77659,10 @@
   "pdf_trend": {
     "bias": -1,
     "momentum_lookback_days": 63,
-    "momentum_return_pct": -9.384099494885179,
-    "realized_ann_vol_pct": 40.04421599525224,
+    "momentum_return_pct": -9.273989411451765,
+    "realized_ann_vol_pct": 40.16307142897706,
     "target_ann_vol_pct": 12.0,
-    "target_leverage": 0.2996687462035155
+    "target_leverage": 0.2987819300926815
   },
   "repo_sources": [
     {
@@ -77702,37 +77760,37 @@
       "max_sleeve_weight": 0.8
     },
     "backtest": {
-      "sharpe": 0.0568416549839039,
-      "max_drawdown": -0.1145718411425769,
-      "total_return": 0.07232618589297446,
-      "win_rate": 0.21,
+      "sharpe": -0.20218572371083518,
+      "max_drawdown": -0.32112712865369,
+      "total_return": -0.3211262330668698,
+      "win_rate": 0.17,
       "n_trades": 227
     },
     "cvar_sized": {
       "weights": {
-        "long_signal": 0.15,
-        "short_signal": 0.05,
+        "long_signal": 0.1,
+        "short_signal": 0.1,
         "cash": 0.8
       },
-      "objective": -0.0012360066645132125,
-      "expected_return": 7.176117805634542e-05,
-      "cvar_loss": 0.0004359226141898526,
-      "sharpe": 0.22035872277628077,
-      "max_drawdown": -0.00605223035918645,
-      "total_return": 0.036503321446250014,
-      "win_rate": 0.242,
+      "objective": -0.00285296929328789,
+      "expected_return": -5.401433555756628e-05,
+      "cvar_loss": 0.0009329849859101079,
+      "sharpe": -0.14416009127845852,
+      "max_drawdown": -0.027278154705396185,
+      "total_return": -0.02668054342121906,
+      "win_rate": 0.186,
       "n_trades": 227
     }
   },
   "kx_confluence": {
-    "enabled": true,
-    "quality": 1.096550692269995,
+    "enabled": false,
+    "quality": 0.0,
     "sentiment_bias": 0.1894273127753304,
-    "long_relax": 0.8234408466851616,
+    "long_relax": 1.0,
     "short_boost": 1.0,
-    "cvar_sharpe": 0.22035872277628077,
-    "backtest_sharpe": 0.0568416549839039,
-    "cvar_total_return": 0.036503321446250014
+    "cvar_sharpe": -0.14416009127845852,
+    "backtest_sharpe": -0.20218572371083518,
+    "cvar_total_return": -0.02668054342121906
   },
   "portfolio_optimization_stats": {
     "assets": [
@@ -77745,7 +77803,7 @@
     "fit_type": "gaussian",
     "confidence": 0.95,
     "scenario_count": 600,
-    "covariance_trace": 9.149003300492351e-05,
+    "covariance_trace": 9.30804640808931e-05,
     "optimal_weights": [
       {
         "symbol": "ES",
@@ -77771,36 +77829,36 @@
     "frontier": [
       {
         "risk_aversion": 0.5,
-        "expected_return_pct": 0.015754893790137465,
-        "cvar_loss_pct": 0.12746305283361453,
-        "objective": -0.0006352954059898499
+        "expected_return_pct": 0.01218093823959085,
+        "cvar_loss_pct": 0.12833713783919531,
+        "objective": -0.0006401240304473111
       },
       {
         "risk_aversion": 1.0,
-        "expected_return_pct": 0.015754893790137465,
-        "cvar_loss_pct": 0.12746305283361453,
-        "objective": -0.0012726106701579226
+        "expected_return_pct": 0.01218093823959085,
+        "cvar_loss_pct": 0.12833713783919531,
+        "objective": -0.0012818097196432877
       },
       {
         "risk_aversion": 2.0,
-        "expected_return_pct": 0.015754893790137465,
-        "cvar_loss_pct": 0.12746305283361453,
-        "objective": -0.002547241198494068
+        "expected_return_pct": 0.01218093823959085,
+        "cvar_loss_pct": 0.12833713783919531,
+        "objective": -0.0025651810980352407
       },
       {
         "risk_aversion": 3.0,
-        "expected_return_pct": 0.015754893790137465,
-        "cvar_loss_pct": 0.12746305283361453,
-        "objective": -0.0038218717268302133
+        "expected_return_pct": 0.01218093823959085,
+        "cvar_loss_pct": 0.12833713783919531,
+        "objective": -0.0038485524764271936
       },
       {
         "risk_aversion": 4.0,
-        "expected_return_pct": 0.015754893790137465,
-        "cvar_loss_pct": 0.12746305283361453,
-        "objective": -0.005096502255166359
+        "expected_return_pct": 0.01218093823959085,
+        "cvar_loss_pct": 0.12833713783919531,
+        "objective": -0.005131923854819147
       }
     ],
-    "window_start": "2026-09-29T07:15:00+00:00",
+    "window_start": "2026-09-30T07:15:00+00:00",
     "window_end": "2026-12-08T21:15:00+00:00"
   }
 }
